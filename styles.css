@@ -53,9 +53,9 @@ h1{
 .tarjeta{
     aspect-ratio: 1 / 1;
     cursor: pointer;
-    background-color: transparent; /* El color estará en las caras */
-    perspective: 1000px; /* Necesario para el efecto 3D */
-    border: none; /* El borde estará en las caras */
+    background-color: transparent; 
+    perspective: 1000px;
+    border: none;
 }
 
 .tarjeta-contenido {
@@ -89,6 +89,9 @@ h1{
     background-color: #4a90e2;
     color: white;
 }
+.tarjeta-dorso{
+    transform: rotateY(180deg);
+}
 
 p{
     font-size: 3rem;
@@ -114,7 +117,7 @@ p{
     border: 1px solid #e0e0e0;
     border-radius: 8px;
     padding: 0.5rem 1rem;
-    flex: 1; /* Para que ambas tarjetas ocupen el mismo espacio */
+    flex: 1; 
     min-width: 140px;
 }
 
